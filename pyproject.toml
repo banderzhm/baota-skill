@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "btpanel-sdk"
+version = "0.2.0"
+description = "Modular Python SDK for Baota BT Panel API"
+requires-python = ">=3.9"
+dependencies = ["requests>=2.28"]
+
+[tool.setuptools.packages.find]
+include = ["btpanel*"]
