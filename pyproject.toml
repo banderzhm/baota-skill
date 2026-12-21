@@ -3,6 +3,8 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 name = "btpanel-sdk"
 version = "0.2.0"
 description = "Modular Python SDK for Baota BT Panel API"
